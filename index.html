@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ルーン | Web Portfolio</title>
+    <meta name="description" content="AIと格闘ゲームを愛するルーンのポートフォリオサイト。AIを相棒としてこれからの社会の第一線を走ります。">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@400;600&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hologram-background"></div>
+    <div class="noise-overlay"></div>
+
+    <main class="container">
+        <header class="glass-panel header-section">
+            <div class="profile-avatar">
+                <img src="assets/avatar.png" alt="ルーンのプロフィール画像">
+            </div>
+            <div class="header-text">
+                <h1 class="glitch-text" data-text="RUNE">ルーン</h1>
+                <p class="subtitle">AI Enthusiast & Fighting Gamer</p>
+            </div>
+        </header>
+
+        <div class="content-grid">
+            <section class="glass-panel profile-section fade-in">
+                <h2 class="section-title">PROFILE<span>.</span></h2>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-label">SKILL</span>
+                        <span class="stat-value">格闘ゲーム</span>
+                    </div>
+                </div>
+                <p class="description">
+                    常にミリ単位の反応速度と読み合いを極める格闘ゲーマー。<br>
+                    現在の関心事は、この講義で扱っているような<strong>「最新の人工知能 (AI)」</strong>について。
+                </p>
+            </section>
+
+            <section class="glass-panel ai-section fade-in delay-1">
+                <h2 class="section-title">VISION ON AI<span>.</span></h2>
+                <ul class="vision-list">
+                    <li>
+                        <div class="list-icon"></div>
+                        <p>就活などでこれから向き合っていくべき確固たる存在。</p>
+                    </li>
+                    <li>
+                        <div class="list-icon"></div>
+                        <p>単なるツールではなく、就活などを戦い抜くための<strong>「相棒（バディ）」</strong>として向き合っていきたい。</p>
+                    </li>
+                    <li>
+                        <div class="list-icon"></div>
+                        <p>この講義を通して、今後のAI社会の<strong>「第一線を走っていける存在」</strong>を目指していく。</p>
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        // Simple Intersection Observer for scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
